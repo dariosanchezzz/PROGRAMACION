@@ -58,7 +58,7 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [Escalera Anidada](tema5/EscaleraAnidada.java) | Este programa muestra una estructura de escalera anidada.| 
 | [Nº Primos](tema5/NumerosPrimos.java) | Este programa calcula y muestra números primos.| 
 | [Suma 0](tema5/Suma0.java) | Este programa suma números de forma continua hasta introducir un cero.| 
-| [Interruptor](tema5/interruptor14.java) | Este programa lee una secuencia de números hasta que se introduzca el número 27 y posteriormente muestre por pantalla si leyó o no el número 14, alguna vez.| 
+| [Interruptor](tema5/Interruptor14.java) | Este programa lee una secuencia de números hasta que se introduzca el número 27 y posteriormente muestre por pantalla si leyó o no el número 14, alguna vez.| 
 
 
 ## TEMA 6
