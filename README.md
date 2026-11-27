@@ -58,12 +58,17 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [Escalera Anidada](tema5/EscaleraAnidada.java) | Este programa muestra una estructura de escalera anidada.| 
 | [Nº Primos](tema5/NumerosPrimos.java) | Este programa calcula y muestra números primos.| 
 | [Suma 0](tema5/Suma0.java) | Este programa suma números de forma continua hasta introducir un cero.| 
+| [Interruptor](tema5/interruptor14.java) | Este programa lee una secuencia de números hasta que se introduzca el número 27 y posteriormente muestre por pantalla si leyó o no el número 14, alguna vez.| 
 
-## TEMA 5
+
+## TEMA 6
 | Ejercicio | Descripción |
 | --- | --- |
-| [Cohete](tema6/MetodosEjercicios.java) |Este programa simula una cuenta atrás de un cohete.|
-| [Es par](tema5/Espar.java) |Este programa comprueba si un número determinado es par.| 
-| [Matriz](tema5/matriz.java) |Este programa imprime la matriz en cada posición sus filas por columna.| 
+| [Métodos](tema6/MetodosEjercicios.java) |Este programa tiene varios métodos de java.|
+| [Números Amigos](tema6/NumerosAmigos.java) |Este programa comprueba si dos números son o no amigos.| 
+| [Max 2](tema6/clase2.java) |Este programa indica cual de 2 números es mayor.| 
+| [Max 3](tema6/clase3.java) |Este programa indica cual de 3 números es mayor.| 
+| [Cilindro](tema6/clasecilindro.java) |Este programa calcula el volumen de un cilindro.| 
+| [DivisoresPrimos](tema6/clasedivisores.java) |Este programa indica la cantidad de divisores primos de un número.| 
 
 
