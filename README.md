@@ -71,4 +71,17 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [Cilindro](tema6/clasecilindro.java) |Este programa calcula el volumen de un cilindro.| 
 | [DivisoresPrimos](tema6/clasedivisores.java) |Este programa indica la cantidad de divisores primos de un número.| 
 
+## TEMA 7
+| Ejercicio | Descripción |
+| --- | --- |
+| [100SumaPares](tema7/100SumaPares.java) |Este programa suma los 100 primeros pares.|
+| [10Inverso](tema7/10Inverso.java) |Este programa recibe 10 números, los almacena en un array y los ordena de forma inversa .|
+| [10MAX](tema7/10MAX.java) |Este programa recibe 10 números y los ordena de mayor o menor.|
+| [10Media](tema7/10Media.java) |Este programa suma 10 números y les hace la media.|
+| [CienImpares](tema7/CienImpares.java) |Este programa imprime los 100 primeros impares.|
+| [CienPares](tema7/CienPares.java) |Este programa CienPares.|
+| [CienPrimerosEnteros](tema7/CienPrimerosEnteros.java) |Este programa imprime los cien primeros números interos.|
+| [CienPrimos](tema7/CienPrimos.java) |Este programa imprime los números primos de los 100 primeros números.|
+| [CienInverso](tema7/cieninverso.java) |Este programa imprime los 100 primeros números de forma inversa.|
+| [Métodos](tema7/100SumaPares.java) |Este programa tiene varios métodos de java.|
 
