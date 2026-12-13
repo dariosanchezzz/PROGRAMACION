@@ -85,3 +85,12 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [CienInverso](tema7/cieninverso.java) |Este programa imprime los 100 primeros números de forma inversa.|
 | [Métodos](tema7/100SumaPares.java) |Este programa tiene varios métodos de java.|
 
+
+## TRABAJO 1º TRIMESTRE
+| Ejercicio | Descripción |
+| --- | --- |
+| [TrabajoPrimerTrrimestre](trabajotrimestr/EstadisticasDeportivas.java) |Este programa es el trabajo del primer trimestre, trata de una calculadora de estadísticas deportivas con puntuaciones, media, mínimo, máximo y partidos que superan una cantidad determinada de puntos.|
+
+
+
+
