@@ -84,6 +84,9 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [CienPrimos](tema7/CienPrimos.java) |Este programa imprime los números primos de los 100 primeros números.|
 | [CienInverso](tema7/cieninverso.java) |Este programa imprime los 100 primeros números de forma inversa.|
 
+| [UnirArrays](tema7/UnirArrays.java) | Este programa almacena 5 números en cada uno de los dos arrays y los une en un tercer array. |
+| [ArrayDoble](tema7/ArrayDoble.java) | Este programa almacena 5 números en un array y los copia a otro multiplicados por 2. |
+
 ## TRABAJO 1º TRIMESTRE
 | Ejercicio | Descripción |
 | --- | --- |
