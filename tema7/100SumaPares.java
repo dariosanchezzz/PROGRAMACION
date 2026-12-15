@@ -14,6 +14,6 @@ public class 100SumaPares {
             System.out.print(a[i] + " ");
         }
 
-        System.out.println("\nLa suma es: " + suma);
+        System.out.println("La suma es: " + suma);
     }
 }
