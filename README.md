@@ -83,8 +83,6 @@ Este repositorio incluye las actividades y prácticas llevadas a cabo en el mód
 | [CienPrimerosEnteros](tema7/CienPrimerosEnteros.java) |Este programa imprime los cien primeros números interos.|
 | [CienPrimos](tema7/CienPrimos.java) |Este programa imprime los números primos de los 100 primeros números.|
 | [CienInverso](tema7/cieninverso.java) |Este programa imprime los 100 primeros números de forma inversa.|
-| [Métodos](tema7/100SumaPares.java) |Este programa tiene varios métodos de java.|
-
 
 ## TRABAJO 1º TRIMESTRE
 | Ejercicio | Descripción |
